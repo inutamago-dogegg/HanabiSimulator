@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58c309f690122254b99a23abf4e8a2ac, type: 3}
+  m_Name: Direction
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.DirectorConfigAsset
+  config:
+    seed: 0
+    bands:
+    - label: "\u3059\u3050"
+      seconds:
+        x: 11
+        y: 26
+      weight: 0.44
+      isLong: 0
+    - label: "\u3075\u3064\u3046"
+      seconds:
+        x: 30
+        y: 75
+      weight: 0.45
+      isLong: 0
+    - label: "\u9577\u3044"
+      seconds:
+        x: 80
+        y: 140
+      weight: 0.25
+      isLong: 1
+    - label: "\u5FD8\u308C\u305F\u3053\u308D"
+      seconds:
+        x: 150
+        y: 210
+      weight: 0.07
+      isLong: 1
+    longAfterLong: 0.3
+    shortAfterShorts: 0.25
+    firstWait:
+      x: 11
+      y: 16
+    openingWaits:
+    - x: 18
+      y: 32
+    - x: 30
+      y: 55
+    - x: 45
+      y: 75
+    tensionFullAt: 150
+    shoboiWeight:
+      x: 0.3
+      y: 0.42
+    classicWeight:
+      x: 0.42
+      y: 0.16
+    oddWeight:
+      x: 0.16
+      y: 0.22
+    bigWeight:
+      x: 0.03
+      y: 0.17
+    dudWeight:
+      x: 0.035
+      y: 0.08
+    feintWeight:
+      x: 0.02
+      y: 0.1
+    maxLetdowns: 3
+    bigPerLetdown: 1.5
+    firstUltraMinutes:
+      x: 5
+      y: 12
+    ultraMinMinutes: 9
+    ultraGuaranteeMinutes: 28
+    ultraCurve: 2.2
+    ultraSilence:
+      x: 75
+      y: 135
+    ultraHang:
+      x: 2.6
+      y: 4.4
+    ultraFalseStart: 0.35
+    ultraRest:
+      x: 55
+      y: 95
+    shoboiAfterUltra: 0.6
+    omenSeconds:
+      x: 5
+      y: 15
+    bluff: 0.22
+    bigHang:
+      x: 0.7
+      y: 1.9
+    recentMemory: 6
+    undiscoveredBoost: 1.8

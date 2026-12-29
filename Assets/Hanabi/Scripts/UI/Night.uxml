@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Night.uss" />
+    <ui:VisualElement name="night">
+        <ui:Label name="first" class="fade wrap" picking-mode="Ignore" />
+        <ui:Label name="name" class="fade title" picking-mode="Ignore" />
+        <ui:Label name="notice" class="fade small wrap" picking-mode="Ignore" />
+        <ui:VisualElement name="volume" class="fade" picking-mode="Ignore">
+            <ui:VisualElement name="level" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="edge" class="fade">
+            <ui:Button name="book" />
+            <ui:Button name="photo" />
+            <ui:Button name="settings" />
+        </ui:VisualElement>
+        <ui:Label name="debug" class="small" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

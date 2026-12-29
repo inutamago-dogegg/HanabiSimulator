@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: starmine
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: starmine
+    displayName: "\u30B9\u30BF\u30FC\u30DE\u30A4\u30F3"
+    note: "\u62CD\u624B\u3092\u3057\u304B\u3051\u305F\u3068\u3053\u308D\u3067\u3001\u3082\u3046\u4E00\u767A\u3060\u3051\u8DB3\u3055\u308C\u305F\u3002"
+    cls: 3
+    weight: 7
+    launch:
+      style: 4
+      height: 68
+      riseSeconds: 4.6
+      thickness: 0.76
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 625
+    shellSize: 2
+    shots: 17
+    shotInterval: 0.27
+    shotSpread: 30
+    finaleDelay: 2.64
+    palettes:
+    - first:
+        r: 1
+        g: 0.2
+        b: 0.46
+      second:
+        r: 1
+        g: 0.8
+        b: 0.16
+    - first:
+        r: 0.16
+        g: 0.8
+        b: 1
+      second:
+        r: 0.86
+        g: 0.93
+        b: 1
+    - first:
+        r: 1
+        g: 0.64
+        b: 0.13
+      second:
+        r: 1
+        g: 0.07
+        b: 0.045
+    layers:
+    - label: "\u5C0F\u7389"
+      pattern: 0
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 80
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 1
+      radius: 12
+      radiusJitter: 0.015
+      drag: 2.6
+      gravity: 1
+      life: 1.65
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color1:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color2:
+        r: 1
+        g: 0.64
+        b: 0.13
+      changeAt:
+        x: 0.55
+        y: 2
+      usePalette: 1
+      trail: 0.36
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 0
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 0.55
+      glow: 0.15
+      smoke: 1
+    - label: "\u5C3A\u7389"
+      pattern: 0
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 640
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 1
+      volleyOnly: 0
+      radius: 46
+      radiusJitter: 0.07
+      drag: 2.6
+      gravity: 1
+      life: 3.5
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color1:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color2:
+        r: 1
+        g: 0.64
+        b: 0.13
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0.95
+      trailBright: 0.32
+      ember:
+        r: 1
+        g: 0.19
+        b: 0.045
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 11
+      motionArgs:
+        x: 2
+        y: 1.65
+      motionExtra: 0.65
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 1.6
+      glow: 1
+      smoke: 1.5
+    effect: 0
+    effectTiming:
+      x: 0
+      y: 0
+    effectValue: 0
+    sounds:
+    - cue: burst_small
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 1
+      finaleOnly: 0
+    - cue: burst_big
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 1

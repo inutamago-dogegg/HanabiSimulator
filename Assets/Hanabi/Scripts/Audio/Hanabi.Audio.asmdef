@@ -1,0 +1,7 @@
+{
+    "name": "Hanabi.Audio",
+    "rootNamespace": "Hanabi.Audio",
+    "references": [
+        "Hanabi.Core"
+    ]
+}

@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: strobe
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: strobe
+    displayName: "\u30B9\u30C8\u30ED\u30DC"
+    note: "\u6700\u5F8C\u306E\u4E00\u7C92\u3060\u3051\u3001\u6D88\u3048\u308B\u5408\u56F3\u3092\u805E\u3044\u3066\u3044\u306A\u304B\u3063\u305F\u3002"
+    cls: 1
+    weight: 5
+    launch:
+      style: 0
+      height: 68
+      riseSeconds: 3.6
+      thickness: 0.53999996
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 410
+    shellSize: 1
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers:
+    - label: "\u70B9\u6EC5"
+      pattern: 0
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 210
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 23
+      radiusJitter: 0.015
+      drag: 2.6
+      gravity: 0.1
+      life: 3.5
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color1:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color2:
+        r: 0.86
+        g: 0.93
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 3.4
+      strobeFrom: 0
+      crackle: 0.45
+      motion: 0
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 1
+      glow: 1
+      smoke: 1
+    - label: "\u6700\u5F8C\u306E\u4E00\u7C92"
+      pattern: 5
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 1
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 0
+      radiusJitter: 0.015
+      drag: 2.6
+      gravity: 1
+      life: 4.6
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 9
+        y: 6
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color1:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color2:
+        r: 0.86
+        g: 0.93
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 2
+      strobeFrom: 0
+      crackle: 0
+      motion: 0
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 0
+      glow: 1
+      smoke: 0
+    effect: 0
+    effectTiming:
+      x: 0
+      y: 0
+    effectValue: 0
+    sounds:
+    - cue: burst_mid
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0
+    - cue: crackle_sparse
+      time: 0.9
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0

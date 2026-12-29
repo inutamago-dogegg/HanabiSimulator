@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>painting</title>
+<style>
+  body { margin: 0; background: #202631 }
+  canvas { display: block; max-width: 100%; max-height: 100vh; margin: auto }
+</style>
+<canvas></canvas>
+<script src="brush.js"></script>
+<script src="layers.js"></script>
+<script>
+  async function paint() {
+    const query = new URLSearchParams(location.search);
+    const name = query.get('layer') || 'sheet';
+    if (!Object.hasOwn(layers, name)) throw new Error('Unknown layer');
+    const canvas = document.querySelector('canvas');
+    const {width, height} = layers[name];
+    canvas.width = width;
+    canvas.height = height;
+    drawLayer(canvas.getContext('2d'), name);
+    if (query.get('save') === '1') {
+      const body = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+      if (!body) throw new Error('PNG encoding failed');
+      const response = await fetch('/Assets/Hanabi/Art/' + name + '.png', {method: 'POST', body});
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+    }
+    document.title = 'ready';
+  }
+  paint().catch(error => {
+    document.title = 'error';
+    console.error(error);
+  });
+</script>
+</html>

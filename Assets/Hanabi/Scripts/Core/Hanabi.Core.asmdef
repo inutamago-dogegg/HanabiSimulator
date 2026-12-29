@@ -1,0 +1,6 @@
+{
+    "name": "Hanabi.Core",
+    "rootNamespace": "Hanabi.Core",
+    "references": [],
+    "noEngineReferences": true
+}

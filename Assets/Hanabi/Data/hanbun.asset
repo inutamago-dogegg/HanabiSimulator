@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: hanbun
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: hanbun
+    displayName: "\u534A\u5206\u82B1\u706B"
+    note: "\u53F3\u3067\u4E88\u7B97\u3092\u4F7F\u3044\u5207\u3063\u305F\u3002\u5DE6\u306F\u5C0F\u92AD\u306E\u5206\u3002"
+    cls: 0
+    weight: 5
+    launch:
+      style: 0
+      height: 68
+      riseSeconds: 2.5
+      thickness: 0.32
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 210
+    shellSize: 0
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers:
+    - label: "\u53F3"
+      pattern: 1
+      args:
+        x: 1
+        y: 0
+      shape: 0
+      count: 100
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 6.4
+      radiusJitter: 0.065
+      drag: 2.6
+      gravity: 1
+      life: 2.2
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color1:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color2:
+        r: 1
+        g: 0.64
+        b: 0.13
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0.72
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 0
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 1
+      glow: 1
+      smoke: 1
+    - label: "\u5DE6"
+      pattern: 1
+      args:
+        x: -1
+        y: 0
+      shape: 0
+      count: 12
+      delay: 2.4
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 0.78
+      radiusJitter: 0.015
+      drag: 7
+      gravity: 1
+      life: 0.48
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color1:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color2:
+        r: 0.86
+        g: 0.93
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 0
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 0
+      glow: 1
+      smoke: 0
+    effect: 0
+    effectTiming:
+      x: 0
+      y: 0
+    effectValue: 0
+    sounds:
+    - cue: burst_small
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0
+    - cue: squeak
+      time: 2.4
+      volumeDb: -6
+      pan: -0.2
+      pitch: 1.35
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0

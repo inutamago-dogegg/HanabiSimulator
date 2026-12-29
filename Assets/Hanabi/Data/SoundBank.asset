@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bb51d8e4ea799942856e3c0393a4971, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: Hanabi.Audio::Hanabi.Audio.SoundBank
+  sounds:
+  - cue: bell
+    clips:
+    - {fileID: 8300000, guid: cbb3abadf6156a24eb7afd4ba0587be9, type: 3}
+  - cue: birds
+    clips:
+    - {fileID: 8300000, guid: 3eb62f4068b7f6145b2c114f78c1e8dd, type: 3}
+  - cue: blink
+    clips:
+    - {fileID: 8300000, guid: d25e793f3f73dae49828c7e05b59cbcf, type: 3}
+    - {fileID: 8300000, guid: 8c7a20c925cea6a41a3f36029a5a04d4, type: 3}
+  - cue: burst_big
+    clips:
+    - {fileID: 8300000, guid: 031c87d285e4ff94cbcabea4d19d4326, type: 3}
+    - {fileID: 8300000, guid: 1d18008ba09d6a64c88691c43f9c1c60, type: 3}
+    - {fileID: 8300000, guid: 633720ca1c6ad8b4788ba65512d0d2b3, type: 3}
+    - {fileID: 8300000, guid: 303e8932919e20944adcad90a18fe9b8, type: 3}
+  - cue: burst_giant
+    clips:
+    - {fileID: 8300000, guid: 5a7bf7243deb6e245b2408ebd8abe7d2, type: 3}
+    - {fileID: 8300000, guid: ad5422787eea84949b5fa0cb7acafd2f, type: 3}
+    - {fileID: 8300000, guid: 89fd4a63432521e48b4aa369f3f42877, type: 3}
+  - cue: burst_mid
+    clips:
+    - {fileID: 8300000, guid: ed9b3f88163857742bd27ab5d991964b, type: 3}
+    - {fileID: 8300000, guid: 9a14fd06cde159840b8f2df6748e2ac3, type: 3}
+    - {fileID: 8300000, guid: 945388250bc81dd479a4557b398bb054, type: 3}
+    - {fileID: 8300000, guid: 0c22af984b801a5499e8e81c37ca1a63, type: 3}
+    - {fileID: 8300000, guid: 62b0d33d70e44f241a350cbadce671f5, type: 3}
+    - {fileID: 8300000, guid: ce7ac1bb7894083458f20aff53d3577b, type: 3}
+  - cue: burst_small
+    clips:
+    - {fileID: 8300000, guid: 5f883c28c10444b42b022e4db52a8e28, type: 3}
+    - {fileID: 8300000, guid: e6619d3031686164eb0eec5ba389274c, type: 3}
+    - {fileID: 8300000, guid: fb371ffdde6b99843babff9f9ba26429, type: 3}
+    - {fileID: 8300000, guid: 409fdc70c2823d8478290426976a77b0, type: 3}
+    - {fileID: 8300000, guid: 962ab9b8abf09a249b69c004043f3172, type: 3}
+    - {fileID: 8300000, guid: 0fe322b5a437abf4da2e228418e3559a, type: 3}
+  - cue: burst_tiny
+    clips:
+    - {fileID: 8300000, guid: 58c64c08de2149f47ba9f2896ff6441c, type: 3}
+    - {fileID: 8300000, guid: e910f02871e9c0641a2ebe70199696d4, type: 3}
+    - {fileID: 8300000, guid: 151a00000baf91c46afd161fe070843e, type: 3}
+    - {fileID: 8300000, guid: e7da4ac7aacf47f47890a704c1c92eab, type: 3}
+  - cue: buzz
+    clips:
+    - {fileID: 8300000, guid: 86ad2114ae4bcae4c8a6efc0fdcbf644, type: 3}
+    - {fileID: 8300000, guid: 82f098541f0fe9549badb9f3705a08f8, type: 3}
+  - cue: crackle
+    clips:
+    - {fileID: 8300000, guid: 13efba72ca0ef974596e6e965a0d8f74, type: 3}
+    - {fileID: 8300000, guid: 11e86c06d89449342956b764ff42ce61, type: 3}
+    - {fileID: 8300000, guid: de3a8302d4d67d541a8c65ba3ea7eb2e, type: 3}
+    - {fileID: 8300000, guid: c9bac77c6c41f7949a921e15378109c0, type: 3}
+  - cue: crackle_sparse
+    clips:
+    - {fileID: 8300000, guid: f479de92e6da53147a7c588924a7f363, type: 3}
+    - {fileID: 8300000, guid: 42d5b774594d53149a2550b2f2998bc0, type: 3}
+    - {fileID: 8300000, guid: 47498c51ce4646a4bbc6b2b5ba63ca87, type: 3}
+  - cue: fizz
+    clips:
+    - {fileID: 8300000, guid: fc125dd4776cbf344a913aca3c4fe9d1, type: 3}
+    - {fileID: 8300000, guid: 461d27ba945bbb64cb3aecf870347421, type: 3}
+    - {fileID: 8300000, guid: f66b056d2feb7ca40bc6f1ed49f47d22, type: 3}
+  - cue: knock
+    clips:
+    - {fileID: 8300000, guid: 037357789333e3b4fa6cf6121dc9f244, type: 3}
+    - {fileID: 8300000, guid: ad9b489e96f8bc546a87c808c2ebe23c, type: 3}
+    - {fileID: 8300000, guid: 05a6712964c7a3f498d76be6beef10f4, type: 3}
+    - {fileID: 8300000, guid: 16e19f34619f0cd46b0b3355c3e50cd7, type: 3}
+    - {fileID: 8300000, guid: 82c980ffb5fca0a4ab8ccc8dfec3418a, type: 3}
+    - {fileID: 8300000, guid: b0f586336e6a77640a6f0be810a33145, type: 3}
+  - cue: lift_big
+    clips:
+    - {fileID: 8300000, guid: e437a811d9e887444ac94cb118d035a2, type: 3}
+    - {fileID: 8300000, guid: bbea9327d1c143c468f4fc01b00bdcee, type: 3}
+    - {fileID: 8300000, guid: cb2fafb704d8ba74cac47320a91b280b, type: 3}
+  - cue: lift_giant
+    clips:
+    - {fileID: 8300000, guid: a4e96e2ee64658e43a5056743fecc283, type: 3}
+    - {fileID: 8300000, guid: 97bcd14dcafbfdd49a4cbb8452db2de7, type: 3}
+  - cue: lift_mid
+    clips:
+    - {fileID: 8300000, guid: 4a0056b2d8877594783c89cbc7a84b16, type: 3}
+    - {fileID: 8300000, guid: 223e761a24847044e92359ae95e7329a, type: 3}
+    - {fileID: 8300000, guid: c4b3284b94ae24d4f87f34a4de0bc10e, type: 3}
+    - {fileID: 8300000, guid: efeae4b453dfeaf40ac6475f18dbdad0, type: 3}
+  - cue: lift_small
+    clips:
+    - {fileID: 8300000, guid: fe35dda440d36f84898d8c798690b6b3, type: 3}
+    - {fileID: 8300000, guid: 2e6e97094e5aa8a4d91c93fd32edf47d, type: 3}
+    - {fileID: 8300000, guid: 1cdfbb74e2e7da847bc59decf46c407a, type: 3}
+  - cue: plop
+    clips:
+    - {fileID: 8300000, guid: f36bcb2e53f82de48b8190fd3414dda1, type: 3}
+    - {fileID: 8300000, guid: e24430634e5945a4b9dfb0675ac2f76b, type: 3}
+    - {fileID: 8300000, guid: bd598f72ae4a5e44aa09efd7f6f9b821, type: 3}
+  - cue: pop
+    clips:
+    - {fileID: 8300000, guid: 861a0bffbd105f94b973dea97b0d0f47, type: 3}
+    - {fileID: 8300000, guid: d5dd6f2d2fa0fd246a53a8a8e8ce0467, type: 3}
+    - {fileID: 8300000, guid: b099a2c8bc9a0a54f95ce3ad92b4edd0, type: 3}
+    - {fileID: 8300000, guid: 6cdc53ccb2d94fd4388513518d6dafa7, type: 3}
+    - {fileID: 8300000, guid: e6c06272b4a751243be963f99c15cbbe, type: 3}
+    - {fileID: 8300000, guid: 04f3fb27a03cd854e9d2cc92cd4f7cc2, type: 3}
+  - cue: puff
+    clips:
+    - {fileID: 8300000, guid: 19c1b503895d560409458eca74a6cd8f, type: 3}
+    - {fileID: 8300000, guid: ea29e8d4ea913614888078782beb37b9, type: 3}
+    - {fileID: 8300000, guid: 148a92be475a3c247ae4c1ee48cf9e32, type: 3}
+  - cue: rewind
+    clips:
+    - {fileID: 8300000, guid: eb9585193f7001044852431b1a43db2b, type: 3}
+    - {fileID: 8300000, guid: 15324dcff69bc5e4eb2ad7d5ea2720cb, type: 3}
+  - cue: rise_big
+    clips:
+    - {fileID: 8300000, guid: b9568fd66861bf7459953b018ec1674a, type: 3}
+    - {fileID: 8300000, guid: 74eb88853ce3297469a6c3d742c28dee, type: 3}
+  - cue: senko
+    clips:
+    - {fileID: 8300000, guid: 0d04dcd85dd6a414caf8b6466cbe49f1, type: 3}
+    - {fileID: 8300000, guid: cdf8f9f198dc2ef4791f99a22011a363, type: 3}
+  - cue: sizzle_rain
+    clips:
+    - {fileID: 8300000, guid: 6d57a8bfb3d284f4899b1f91762d5a90, type: 3}
+    - {fileID: 8300000, guid: 2ac5b4e774971d443b9bc31fc2f26052, type: 3}
+  - cue: spin
+    clips:
+    - {fileID: 8300000, guid: dddbc105f1ed6dc48950ed6b1b171f6f, type: 3}
+    - {fileID: 8300000, guid: 26c86f6690204ed42936f3324025602b, type: 3}
+  - cue: squeak
+    clips:
+    - {fileID: 8300000, guid: 006914e7132de054abe9fd476f0016aa, type: 3}
+  - cue: underwater_burst
+    clips:
+    - {fileID: 8300000, guid: e87ab65e66a60a04d98844244346ccd1, type: 3}
+    - {fileID: 8300000, guid: b4a91834bf963d84ebc887d005a5d4e9, type: 3}
+  - cue: whistle
+    clips:
+    - {fileID: 8300000, guid: b83a7dd449d980b4cab0ac162bf59412, type: 3}
+    - {fileID: 8300000, guid: 1f22321ec50a67e44bb620f839558c43, type: 3}
+    - {fileID: 8300000, guid: a0432002de7b0444eaeda750a3a5df3e, type: 3}
+    - {fileID: 8300000, guid: 3ce984defc8b4bf4884c6fe968b2e3fc, type: 3}
+  - cue: whistle_bad
+    clips:
+    - {fileID: 8300000, guid: 47da23b9a0b61b34c8008fe33d9d96b6, type: 3}
+    - {fileID: 8300000, guid: 14498b2f12f27fb4cb380db12129af78, type: 3}
+    - {fileID: 8300000, guid: 5fb364f8634647b4d9c22383923d1b2d, type: 3}
+  ambience:
+  - cue: amb_air
+    clips:
+    - {fileID: 8300000, guid: 8ed468cb45fde654b9f7438a07f03b25, type: 3}
+  - cue: amb_frog
+    clips:
+    - {fileID: 8300000, guid: 9f7d1800e91480742b5922a983dafb97, type: 3}
+  - cue: amb_insect_a
+    clips:
+    - {fileID: 8300000, guid: 8a1825928f7c83e4981b16c6db05d4a3, type: 3}
+  - cue: amb_insect_b
+    clips:
+    - {fileID: 8300000, guid: add27300622fad04b8381551fa4e952b, type: 3}
+  - cue: amb_insect_c
+    clips:
+    - {fileID: 8300000, guid: f9b31d7e0542db14ea76dff7b0336c4e, type: 3}
+  - cue: amb_insect_d
+    clips:
+    - {fileID: 8300000, guid: 4948296c8799d2d49b73e32aa3674cbf, type: 3}
+  - cue: amb_river
+    clips:
+    - {fileID: 8300000, guid: 03f6f405e94a5034a8e8210c50ae5812, type: 3}

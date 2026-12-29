@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: kemuri
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: kemuri
+    displayName: "\u7159\u7389"
+    note: "\u663C\u306E\u90E8\u3068\u9593\u9055\u3048\u3066\u51FA\u3066\u304D\u305F\u3002"
+    cls: 0
+    weight: 6
+    launch:
+      style: 1
+      height: 68
+      riseSeconds: 2.5
+      thickness: 0.32
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 210
+    shellSize: 0
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers: []
+    effect: 10
+    effectTiming:
+      x: 1
+      y: 13
+    effectValue: 0
+    sounds:
+    - cue: puff
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0

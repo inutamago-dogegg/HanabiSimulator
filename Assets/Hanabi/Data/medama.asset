@@ -1,0 +1,295 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: medama
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: medama
+    displayName: "\u76EE\u7389"
+    note: "\u3042\u305F\u308A\u3092\u78BA\u8A8D\u3057\u3066\u3001\u3053\u3061\u3089\u3092\u898B\u3066\u3001\u4E00\u56DE\u307E\u3070\u305F\u304D\u3057\u305F\u3002"
+    cls: 2
+    weight: 5
+    launch:
+      style: 0
+      height: 68
+      riseSeconds: 3.6
+      thickness: 0.53999996
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 410
+    shellSize: 1
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers:
+    - label: "\u307E\u3076\u305F"
+      pattern: 12
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 210
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 22
+      radiusJitter: 0
+      drag: 2.6
+      gravity: 0
+      life: 6
+      lifeJitter: 0
+      size: 0.47
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color1:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color2:
+        r: 0.86
+        g: 0.93
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 5
+      motionArgs:
+        x: 0
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 1
+      glow: 1
+      smoke: 1
+    - label: "\u8679\u5F69"
+      pattern: 13
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 348
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 8
+      radiusJitter: 0.015
+      drag: 2.6
+      gravity: 0
+      life: 6
+      lifeJitter: 0
+      size: 0.29
+      brightness: 3.2
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 0.16
+        g: 0.8
+        b: 1
+      color1:
+        r: 0.16
+        g: 0.8
+        b: 1
+      color2:
+        r: 0.16
+        g: 0.8
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 6
+      motionArgs:
+        x: 6
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 0
+      glow: 1
+      smoke: 0
+    - label: "\u77B3\u306E\u5149"
+      pattern: 5
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 1
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 0
+      radiusJitter: 0.015
+      drag: 2.6
+      gravity: 0
+      life: 6
+      lifeJitter: 0
+      size: 1.15
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: -3.8999999
+        y: 4.29
+      color0:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color1:
+        r: 0.86
+        g: 0.93
+        b: 1
+      color2:
+        r: 0.86
+        g: 0.93
+        b: 1
+      changeAt:
+        x: 2
+        y: 2
+      usePalette: 0
+      trail: 0
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.42
+        b: 0.12
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 6
+      motionArgs:
+        x: 6
+        y: 0
+      motionExtra: 0
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 0
+      glow: 1
+      smoke: 0
+    effect: 9
+    effectTiming:
+      x: 3
+      y: 3
+    effectValue: 0
+    sounds:
+    - cue: burst_mid
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0
+    - cue: blink
+      time: 4.45
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0

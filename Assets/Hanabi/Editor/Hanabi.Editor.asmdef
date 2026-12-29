@@ -1,0 +1,15 @@
+{
+    "name": "Hanabi.Editor",
+    "rootNamespace": "Hanabi.Editor",
+    "references": [
+        "Hanabi.Core",
+        "Hanabi.App",
+        "Hanabi.Audio",
+        "Hanabi.Rendering",
+        "Hanabi.UI",
+        "VContainer",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": ["Editor"]
+}

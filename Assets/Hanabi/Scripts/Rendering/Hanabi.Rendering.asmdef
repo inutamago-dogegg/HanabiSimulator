@@ -1,0 +1,9 @@
+{
+    "name": "Hanabi.Rendering",
+    "rootNamespace": "Hanabi.Rendering",
+    "references": [
+        "Hanabi.Core",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ]
+}

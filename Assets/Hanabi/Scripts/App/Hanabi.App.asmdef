@@ -1,0 +1,15 @@
+{
+    "name": "Hanabi.App",
+    "rootNamespace": "Hanabi.App",
+    "references": [
+        "Hanabi.Core",
+        "Hanabi.Audio",
+        "Hanabi.Rendering",
+        "Hanabi.UI",
+        "VContainer",
+        "UniTask",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ]
+}

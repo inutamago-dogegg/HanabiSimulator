@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d22b39cde196f3b4da1b31ab3b082edf, type: 3}
+  m_Name: ShowRenderAssets
+  m_EditorClassIdentifier: Hanabi.Rendering::Hanabi.Rendering.ShowRenderAssets
+  fire: {fileID: 4800000, guid: 12367f84bc0cd4a4e8f7751acfd51fe9, type: 3}
+  landscape: {fileID: 4800000, guid: b1f54001b1fdc0d41bd851227b4f8090, type: 3}
+  hills: {fileID: 2800000, guid: 0bb13957063ed554cb477ba8d3b9a674, type: 3}
+  shore: {fileID: 2800000, guid: da3d5a910b0674b4585c78307f78f666, type: 3}
+  shore_lights: {fileID: 2800000, guid: 76a23ab158578b74bb186e14db394175, type: 3}
+  bank: {fileID: 2800000, guid: 12988334d42913c49990f2b6f7147e02, type: 3}
+  reeds_left: {fileID: 2800000, guid: 9fd0a7622389b674183a4e6bf9f3c8b0, type: 3}
+  reeds_right: {fileID: 2800000, guid: a5ecd99142bb1f5469ee8f1aee983bde, type: 3}
+  figure_body: {fileID: 2800000, guid: 90ba37b795c7a344aafba985be2d9988, type: 3}
+  figure_head: {fileID: 2800000, guid: e747ffc259ed44a4c8df13e27805d0e0, type: 3}
+  figure_arm: {fileID: 2800000, guid: 8f88e2dca8a7f984297710dfef951bc9, type: 3}
+  props: {fileID: 2800000, guid: c3188694f798b3748a654d622cbab4a0, type: 3}
+  duck: {fileID: 2800000, guid: f683aa47d977aa74e8d13d8727961841, type: 3}

@@ -1,0 +1,9 @@
+<meta charset=utf8><title>saving</title><script type=module>
+// 比較画像を docs/ui/art/ に書き出す
+const list=[];for(const s of['real','illust','pixel'])for(const [n,t] of [['wait',2],['kiku',1.4],['ultra',2.2]])list.push([s,n,t,1600,900]);
+for(const s of['real','illust','pixel'])list.push([s,'ultra',2.2,810,1440]);
+const f=document.createElement('iframe');f.width=1600;f.height=1440;document.body?.append(f)||document.documentElement.append(f);
+for(const [s,n,t,w,h] of list){f.src=`index.html?style=${s}&shot=${n}&t=${t}&w=${w}&h=${h}`;
+ await new Promise(r=>{const i=setInterval(()=>{const d=f.contentDocument;if(d?.title==='ready'&&d.location.search.includes(`style=${s}&shot=${n}`)&&d.location.search.includes(`w=${w}`)){clearInterval(i);r()}},50)});
+ const c=f.contentDocument.querySelector('canvas');const b=await new Promise(r=>c.toBlob(r));await fetch(`/docs/ui/art/${s}-${n}${h>w?'-tall':''}.png`,{method:'POST',body:b})}
+document.title='saved'</script>

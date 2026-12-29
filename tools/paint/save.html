@@ -1,0 +1,7 @@
+<meta charset=utf8><title>saving</title><script type=module>
+// 全部の層を Assets/Hanabi/Art/ に書き出す
+const f=document.createElement('iframe');document.documentElement.append(f);
+for(const n of ['hills','shore','shore_lights','bank','reeds_left','reeds_right','figure_body','figure_head','figure_arm','props','duck']){f.src=`index.html?layer=${n}`;
+ await new Promise(r=>{const i=setInterval(()=>{const d=f.contentDocument;if(d?.title==='ready'&&d.location.search===`?layer=${n}`){clearInterval(i);r()}},80)});
+ const b=await new Promise(r=>f.contentDocument.querySelector('canvas').toBlob(r,'image/png'));await fetch(`/Assets/Hanabi/Art/${n}.png`,{method:'POST',body:b})}
+document.title='saved'</script>

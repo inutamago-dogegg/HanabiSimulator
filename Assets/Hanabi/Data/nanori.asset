@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: nanori
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: nanori
+    displayName: "\u540D\u4E57\u308A\u83CA"
+    note: "\u81EA\u5DF1\u7D39\u4ECB\u3092\u3057\u3066\u304B\u3089\u3001\u666E\u901A\u306B\u83CA\u3092\u3084\u3063\u305F\u3002"
+    cls: 2
+    weight: 4
+    launch:
+      style: 0
+      height: 68
+      riseSeconds: 3.6
+      thickness: 0.53999996
+      whistle: 1
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 410
+    shellSize: 1
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers:
+    - label: "\u6587\u5B57\u304B\u3089\u83CA"
+      pattern: 0
+      args:
+        x: 0
+        y: 0
+      shape: 0
+      count: 280
+      delay: 0
+      stagger: 0
+      secondAct: 0
+      finaleOnly: 0
+      volleyOnly: 0
+      radius: 23
+      radiusJitter: 0.07
+      drag: 2.6
+      gravity: 1
+      life: 3.5
+      lifeJitter: 0
+      size: 0.36
+      brightness: 6
+      offset:
+        x: 0
+        y: 0
+      velocity:
+        x: 0
+        y: 0
+      color0:
+        r: 1
+        g: 0.2
+        b: 0.46
+      color1:
+        r: 1
+        g: 0.64
+        b: 0.13
+      color2:
+        r: 1
+        g: 0.07
+        b: 0.045
+      changeAt:
+        x: 0.41428572
+        y: 0.85714287
+      usePalette: 0
+      trail: 1.5
+      trailBright: 0.5
+      ember:
+        r: 1
+        g: 0.19
+        b: 0.045
+      sparks: 0
+      sparkLife: 1.2
+      sparkSpread: 1
+      sparkFall: 3
+      flicker: 0.15
+      strobeHz: 0
+      strobeFrom: 0
+      crackle: 0
+      motion: 11
+      motionArgs:
+        x: 2
+        y: 1.65
+      motionExtra: 0.65
+      split: 0
+      splitAt: 1
+      splitCross: 0
+      splitRainbow: 0
+      splitRadius: 4
+      splitLife: 1.2
+      splitTrail: 0.35
+      splitSize: 0.3
+      splitBrightness: 6
+      splitColor:
+        r: 1
+        g: 1
+        b: 1
+      splitCrackle: 0
+      splitSound: 
+      flash: 1
+      glow: 1
+      smoke: 1
+    effect: 8
+    effectTiming:
+      x: 0
+      y: 0
+    effectValue: 0
+    sounds:
+    - cue: burst_mid
+      time: 0
+      volumeDb: 0
+      pan: 0
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0

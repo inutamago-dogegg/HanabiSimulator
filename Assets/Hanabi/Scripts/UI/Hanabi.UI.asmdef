@@ -1,0 +1,8 @@
+{
+    "name": "Hanabi.UI",
+    "rootNamespace": "Hanabi.UI",
+    "references": [
+        "Hanabi.Core",
+        "Unity.InputSystem"
+    ]
+}

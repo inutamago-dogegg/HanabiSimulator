@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df3faa86ba718c94590ed6f984b2a627, type: 3}
+  m_Name: hyoro
+  m_EditorClassIdentifier: Hanabi.App::Hanabi.App.FireworkAsset
+  spec:
+    id: hyoro
+    displayName: "\u66F2\u304C\u308A\u7389"
+    note: "\u307E\u3063\u3059\u3050\u98DB\u3076\u6C17\u304C\u6700\u521D\u304B\u3089\u306A\u304B\u3063\u305F\u3002"
+    cls: 0
+    weight: 6
+    launch:
+      style: 3
+      height: 68
+      riseSeconds: 2.5
+      thickness: 0.32
+      whistle: 0
+      fixedPlace: 0
+      x: 0
+    distanceMeters: 210
+    shellSize: 0
+    shots: 1
+    shotInterval: 0.5
+    shotSpread: 0
+    finaleDelay: 0
+    palettes: []
+    layers: []
+    effect: 7
+    effectTiming:
+      x: 1.5
+      y: 0.5
+    effectValue: 0
+    sounds:
+    - cue: burst_tiny
+      time: 1.5
+      volumeDb: 0
+      pan: 1
+      pitch: 1
+      atBurst: 1
+      volleyOnly: 0
+      finaleOnly: 0
