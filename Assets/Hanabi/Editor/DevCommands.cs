@@ -18,7 +18,38 @@ namespace Hanabi.Editor
         const string Input = "_backup/cmd.txt", Output = "_backup/cmd.out";
         static double next;
 
-        static DevCommands() => EditorApplication.update += Poll;
+        static DevCommands()
+        {
+            EditorApplication.update += Poll;
+            EditorApplication.playModeStateChanged += Changed;
+        }
+
+        static void Changed(PlayModeStateChange change)
+        {
+            if (change == PlayModeStateChange.ExitingEditMode)
+                SessionState.SetString("Hanabi.PlayAt", DateTime.UtcNow.Ticks.ToString());
+            if (change == PlayModeStateChange.EnteredPlayMode &&
+                long.TryParse(SessionState.GetString("Hanabi.PlayAt", ""), out long from))
+                Debug.Log($"[Hanabi] play in {(DateTime.UtcNow.Ticks - from) / 1e7:0.00}s mode={(int)EditorSettings.enterPlayModeOptions}");
+            // Scripted arguments must not leak into the next Play pressed by hand.
+            if (change == PlayModeStateChange.EnteredEditMode)
+                SessionState.EraseString("Hanabi.Arguments");
+        }
+
+        // Everything a skipped reload could leave behind, on one line.
+        static string State()
+        {
+            int Systems(UnityEngine.LowLevel.PlayerLoopSystem loop) =>
+                (loop.type?.Namespace?.StartsWith("VContainer") == true ? 1 : 0) +
+                (loop.subSystemList?.Sum(Systems) ?? 0);
+            int Count<T>() where T : UnityEngine.Object => Resources.FindObjectsOfTypeAll<T>().Length;
+            return $"playing={EditorApplication.isPlaying} time={Time.unscaledTime:0.0} frame={Time.frameCount} " +
+                $"mute={EditorUtility.audioMasterMute} volume={AudioListener.volume} vsync={QualitySettings.vSyncCount} " +
+                $"views={Count<NightView>()} sources={Count<AudioSource>()} materials={Count<Material>()} " +
+                $"renderTextures={Count<RenderTexture>()} fonts={Count<Font>()} " +
+                $"loops={Systems(UnityEngine.LowLevel.PlayerLoop.GetCurrentPlayerLoop())} " +
+                $"scopes={Count<NightLifetimeScope>()} mode={(int)EditorSettings.enterPlayModeOptions}";
+        }
 
         static void Poll()
         {
@@ -55,6 +86,12 @@ namespace Hanabi.Editor
                     return "ok";
                 case "build":
                     HanabiBuild.Windows();
+                    return "ok";
+                case "state":
+                    return State();
+                case "mode":
+                    EditorSettings.enterPlayModeOptions = (EnterPlayModeOptions)int.Parse(words[1]);
+                    AssetDatabase.SaveAssets();
                     return "ok";
                 case "stop":
                     EditorApplication.isPlaying = false;

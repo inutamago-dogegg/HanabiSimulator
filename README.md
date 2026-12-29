@@ -74,6 +74,18 @@ Unity 6000.3.19f1 / URP(2D)
 テストは Test Runner の EditMode(`Hanabi.Tests`)。ビルドはメニュー Hanabi > Windows版を作る。
 エディタの音は初めから消してあります。戻すにはメニュー Hanabi の消音の項目を使います。
 
+### Playをすぐ始める設定(Fast Reload)
+
+Playのたびにコードを読み直す処理(Domain Reload)を省いています。シーンは毎回読み直します。シーンまで省いても速くならなかったためです。設定は Project Settings > Editor > Enter Play Mode Settings の「Reload Scene only」。
+
+コードを書く時は、前のPlayの値が残ることに気を付けます。
+
+- 書き換わる `static` 変数は作らない。要る時は `[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]` で初期値に戻す。
+- `static` なイベントや `AudioSettings`、`Application` などのイベントに登録したら、`OnDisable` か `Dispose` で必ず外す。
+- `QualitySettings` など全体の設定を変えたら、`Dispose` で元に戻す。
+- ScriptableObject(花火や間隔の設定)に、遊んでいる間の値を書き込まない。
+- 動きがおかしい時は、同じ欄を「Reload Domain and Scene」にして比べる。
+
 ## 文書
 
 [仕様書](docs/spec.md)、[音の仕様](docs/sound-spec.md)、[画面の仕様](docs/ui/ui-spec.md)、[絵の方向](docs/art-direction.md)、[技術の選定](docs/tech-selection.md)、[構成](docs/architecture.md)、[進捗](docs/progress.md)

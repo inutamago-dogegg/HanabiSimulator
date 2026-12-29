@@ -6,13 +6,14 @@ using VContainer.Unity;
 namespace Hanabi.App
 {
     /// <summary>With -hanabiMeter, writes frame times to the log every five seconds of the night.</summary>
-    public sealed class FrameMeter : IStartable, ITickable
+    public sealed class FrameMeter : IStartable, ITickable, IDisposable
     {
         readonly bool active;
         readonly NightClock clock;
         readonly List<float> total = new(4096), gpu = new(4096);
         readonly FrameTiming[] timing = new FrameTiming[1];
         double next = 5;
+        int vSync = -1;
 
         public FrameMeter(LaunchOptions options, NightClock clock)
         {
@@ -22,8 +23,17 @@ namespace Hanabi.App
 
         public void Start()
         {
-            if (active)
-                QualitySettings.vSyncCount = 0;
+            if (!active)
+                return;
+            vSync = QualitySettings.vSyncCount;
+            QualitySettings.vSyncCount = 0;
+        }
+
+        // The editor keeps quality settings after Play Mode, so put the old value back.
+        public void Dispose()
+        {
+            if (vSync >= 0)
+                QualitySettings.vSyncCount = vSync;
         }
 
         public void Tick()

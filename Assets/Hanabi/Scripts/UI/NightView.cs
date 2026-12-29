@@ -51,6 +51,11 @@ namespace Hanabi.UI
         {
             this.log = log;
             this.catalog = catalog;
+            // Without a scene reload this object still holds the last Play Mode's state.
+            open = null;
+            busy = showing = forced = false;
+            expires = nameUntil = noticeUntil = lineUntil = nameSince = 0;
+            cornerUntil = double.PositiveInfinity;
             root = document.rootVisualElement.Q("night");
             root.parent.style.flexGrow = 1;
             if (root.resolvedStyle.unityFont == null)
