@@ -83,4 +83,4 @@ Unity 6000.3.19f1 / URP(2D)
 - 絵: このプロジェクトのために描いたもの(`tools/paint/` で生成)。花火はすべてシェーダー。
 - 音: 合成した音に、[FSD50K](https://zenodo.org/records/4060432) の録音のうち **CC0** のものを重ねた。使った録音の番号(Freesoundの番号): 11567、112339、134772、149092、164471、180731、202927、220281、232285、253645、368586、392635、393581。
 - 使っている部品: [UniTask](https://github.com/Cysharp/UniTask)、[VContainer](https://github.com/hadashiA/VContainer)、[uLoopMCP](https://github.com/hatayama/uLoopMCP)(`Packages/manifest.json` から取得。このリポジトリには含まない)。
-- このリポジトリ自体のライセンスはまだ決めていない。
+- このリポジトリにライセンスは付けていません。できるのは、GitHub上で見ることとフォークだけです。それ以外の利用(複製、改変、再配布、販売など)は許可していません。上に挙げたCC0の録音と外部の部品は、それぞれの条件に従います。
